@@ -1,4 +1,4 @@
-- [Prime Optimization](##prime-optimization)
+- [Prime Optimization](#prime-optimization)
 - [Sieve of Erasthostenes]
 - [GCD]
 - [LCD]
