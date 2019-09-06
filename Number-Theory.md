@@ -2,3 +2,4 @@
 - [Sieve of Erasthostenes]
 - [GCD]
 - [LCD]
+- [Factorization]
