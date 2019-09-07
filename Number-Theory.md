@@ -1,7 +1,7 @@
 - [Prime Optimization](#prime-optimization)
-- [Sieve of Erasthostenes]
-- [GCD]
-- [LCD]
+- [Sieve of Erasthostenes](#sieve-of-erasthostenes)
+- [GCD](#greatest-common-divisor)
+- [LCD](#lowest-common-divisor)
 - [Factorization]
 
 
@@ -12,7 +12,12 @@
 - Complexidade
 - Example of execution(step-by-step)
 - Guideline
+- Quando usar? Problemas comuns
 
+## Sieve of Erasthostenes
+
+## Greatest Common Divisor
+## Lowest Common Divisor
 ## Resources
 - [Why do we check up to the square root of a prime number to determine if it is prime?](https://stackoverflow.com/questions/5811151/why-do-we-check-up-to-the-square-root-of-a-prime-number-to-determine-if-it-is-pr)
 
